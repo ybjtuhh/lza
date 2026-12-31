@@ -2,7 +2,7 @@
 
 Windows 10 / 11（x64）中文鼠标、键盘连点器。单文件运行，无需安装 Python 或其他运行环境。
 
-**[下载 QuickTap.exe](https://github.com/ybjtuhh/lza/releases/latest/download/QuickTap.exe)** · [版本与校验文件](https://github.com/ybjtuhh/lza/releases/latest)
+**[下载 QuickTap.exe](https://github.com/ybjtuhh/lza/raw/refs/tags/v1.0.0-win64/dist/QuickTap.exe)** · [校验文件](dist/SHA256SUMS.txt) · [版本说明](https://github.com/ybjtuhh/lza/releases/latest)
 
 ![轻点主窗口](quicktap.png)
 
